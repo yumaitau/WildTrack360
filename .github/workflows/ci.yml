@@ -38,10 +38,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # No .nvmrc / engines field in the repo; pin Node 20 LTS (matches @types/node ^20, Next.js 15).
+      # Pin Node 24.24.0 (matches .nvmrc and package.json engines).
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24.24.0'
           cache: npm
 
       - name: Install dependencies
