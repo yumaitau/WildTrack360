@@ -161,6 +161,7 @@
     "@modelcontextprotocol/sdk": "1.32.0",
     "follow-redirects": "1.16.2",
     "body-parser": "2.4.0",
-    "effect": "^3.22.1"
+    "effect": "^3.22.1",
+    "unzipper": "^0.12.5"
   }
 }
